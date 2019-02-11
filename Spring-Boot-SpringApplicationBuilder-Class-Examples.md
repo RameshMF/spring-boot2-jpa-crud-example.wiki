@@ -2,6 +2,7 @@ In this article, we will discuss the usage of SpringApplicationBuilder Class in 
 
 The SpringApplicationBuilder class provides a fluent API and is a builder for the SpringApplication and ApplicationContext instances. It also provides hierarchy support. 
 
+## SpringApplicationBuilder Class Examples
 In below example, we are using SpringApplicationBuilder class to build the Spring application. We turn off the banner and the startup information using SpringApplicationBuilder class APIs:
 ```java
 import org.springframework.boot.Banner.Mode;
