@@ -74,7 +74,7 @@ When you run your application, you should see at least the following output:
 ... 
 ```
 Let's look at one more example, you can programitically specify the whether the sping boot application is web app or standalone like:
-````
+```java
 new SpringApplicationBuilder(Application.class)
  .web(false)
  .run(args); 
