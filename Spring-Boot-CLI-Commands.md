@@ -14,6 +14,7 @@ class WebApp {
 }
 ```
  Now, let’s see the same web application but in Java:
+### WebApp.java
 ```java
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
