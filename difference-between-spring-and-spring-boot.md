@@ -29,12 +29,6 @@ Here are just a few of the features in Spring Boot:
 * Metrics, Helth check, and externalized configuration
 * Automatic config for Spring functionality – whenever possible
 
-# Spring vs Spring Boot with Example
-Spring-based applications have a lot of configuration.
-
-When we use Spring MVC, we need to configure component scan, dispatcher servlet, a view resolver, web jars(for delivering static content) among other things.
-
-
 # Maven Dependencies
 Minimum dependencies required to create a web application and security using the Spring framework:
 ```xml
