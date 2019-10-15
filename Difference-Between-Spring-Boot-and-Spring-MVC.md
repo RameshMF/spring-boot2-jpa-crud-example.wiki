@@ -1,4 +1,4 @@
-In this article, we will discuss the differences between the standard Spring MVC and Spring Boot.
+In this article, we will discuss the differences between the Spring MVC and Spring Boot.
 
 # What is Spring?
 The Spring Framework is a Java platform that provides comprehensive infrastructure support for developing Java applications. Spring handles the infrastructure so application developers can focus on your application.
