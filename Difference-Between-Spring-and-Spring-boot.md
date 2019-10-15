@@ -2,7 +2,7 @@ In this article, we will discuss the differences between the standard Spring fra
 
 We'll focus on and discuss how the modules of Spring framework, like spring MVC and spring Security, differ when used in Spring applications versus when used with Spring Boot applications.
 
-# Spring Vs Spring Boot
+# What is Spring?
 The Spring Framework is a Java platform that provides comprehensive infrastructure support for developing Java applications. Spring handles the infrastructure so application developers can focus on your application.
 
 Spring framework provides nice features like Dependency Injection or IOC and AOP. With DI or IOC, we can develop loosely coupled applications. And loosely-coupled applications can be easily unit tested.
@@ -329,3 +329,17 @@ public class MvcWebConfig implements WebMvcConfigurer {
 Spring Boot 1 required only the dependency of spring-boot-starter-thymeleaf to enable Thymeleaf support in a web application. But because of the new features in Thymeleaf3.0, we have to add thymeleaf-layout-dialect also as a dependency in a Spring Boot 2 web application.
 
 Once the dependencies are in place, we can add the templates to the src/main/resources/templates folder and the Spring Boot will display them automatically.
+
+# Packaging and Deployment
+Some of the advantages of Spring Boot over Spring in the context of deployment include:
+
+* Provides embedded container support
+* Provision to run the jars independently using the command java -jar
+* Option to exclude dependencies to avoid potential jar conflicts when deploying in an external container
+* Option to specify active profiles when deploying
+* Random port generation for integration tests
+
+#  Conclusion
+In this tutorial, we've learned about the differences between Spring and Spring Boot.
+
+In a few words, we can say that the Spring Boot is simply an extension of Spring itself to make the development, testing, and deployment more convenient.
